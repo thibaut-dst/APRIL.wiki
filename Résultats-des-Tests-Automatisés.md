@@ -20,15 +20,29 @@ Statut global : ✅ Réussi ❌ Échoué
 #Tests-unitaires
 Les tests unitaires vérifient que chaque fonction de base fonctionne correctement. Voici un résumé des résultats :
 
-| Test             | Résultat | Durée | Commentaire              |
+| Test             | Résultat | Durée | Détails              |
 |------------------|----------|-------|--------------------------|
-| Test unitaire 1  | Réussi   | 0.5s  | OK                       |
-| Test unitaire 2  | Échoué   | 0.3s  | Erreur dans la fonction X |
+| Test unitaire 1  | ✅ Réussi   | 0.5s  | OK                       |
+| Test unitaire 2  | ❌ Échoué   | 0.3s  | Erreur dans la fonction X |
 
 
 
 #Tests-dintégration
+Ces tests vérifient l'intégration entre les différents modules de l'application.
+
+| Test             | Résultat | Durée | Détails              |
+|------------------|----------|-------|--------------------------|
+| Test unitaire 1  | ✅ Réussi   | 0.5s  | OK                       |
+| Test unitaire 2  | ❌ Échoué   | 0.3s  | Erreur dans la fonction X |
+
 
 #Tests-de-Performance
+Les tests de performance mesurent la rapidité et l'efficacité de certaines fonctions clés sous charge.
+
+| Métrique             | Résultat | Objectif | Détails              |
+|------------------|----------|-------|--------------------------|
+| Test 1  |    |  |  |
+| Test 2  |    |  |  |
+
 
 #Métriques-de-performance
