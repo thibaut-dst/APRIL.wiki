@@ -1,6 +1,6 @@
 Cette page présente les résultats détaillés des tests effectués sur le projet APRIL. Vous trouverez ci-dessous une description des tests unitaires, d'intégration, et de performance, avec des liens vers les logs et métriques.
 
-## Table des Matières
+# Table des Matières
 - [Introduction](#Introduction)
 - [Tests Unitaires](#Tests-unitaires)
 - [Tests d'Intégration](#Tests-dintégration)
