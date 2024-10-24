@@ -5,15 +5,14 @@ Cette page présente les résultats détaillés des tests effectués sur le proj
 - [Tests Unitaires](#Tests-unitaires)
 - [Tests d'Intégration](#Tests-dintégration)
 - [Tests de Performance](#Tests-de-Performance)
-- [Métriques de Performance](#Métriques-de-performance)
 
 
 # Introduction
 Cette section présente les résultats des tests automatiques exécutés via notre pipeline CI/CD sur GitHub Actions. Les tests ont été réalisés sur la branche main avant le déploiement en production.
 
 Dernière exécution des tests :
-Date : 24 octobre 2024
-Statut global : ✅ Réussi ❌ Échoué
+- Date : 
+- Statut global : (✅ Réussi | ❌ Échoué)
 
 
 
@@ -43,6 +42,3 @@ Les tests de performance mesurent la rapidité et l'efficacité de certaines fon
 |------------------|----------|-------|--------------------------|
 | Test 1  |    |  |  |
 | Test 2  |    |  |  |
-
-
-# Métriques-de-performance
