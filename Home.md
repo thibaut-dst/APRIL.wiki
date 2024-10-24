@@ -13,6 +13,6 @@ Pour analyser les perceptions d’acteurs sur les risques littoraux en Occitanie
 
 # Success Criterias
 
-- Taux de rappel (nb de document trouvé vs nb de document existant) --> pb d'info non connu sur l'existant
-- Nb de documents par localisation ? (minimum 50 pour au moins 70% des localisations)
-- Nb de documents par mots clefs ? (minimum 1, moins grave que le précédent)
+- Taux de rappel (nombre de documents trouvés par rapport au nombre de documents existants) → Problème d'information non connue sur l'existant.
+- Nombre de documents par localisation ? (minimum 50 pour au moins 70 % des localisations)
+- Nombre de documents par mots-clés ? (minimum 1, moins critique que le précédent)
