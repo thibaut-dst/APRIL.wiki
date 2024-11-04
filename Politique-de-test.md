@@ -14,7 +14,10 @@ Cette section présente les résultats des tests automatiques exécutés via not
 
 Dernière exécution des tests :
 - Date : 
-- Statut global : (✅ Réussi | ❌ Échoué)
+- Statut global : 
+
+(✅ Réussi | ❌ Échoué)
+
 
 # Test Policy Scope
 The scope of your test policy covers the following key components:
@@ -65,6 +68,7 @@ Ces tests vérifient l'intégration entre les différents modules de l'applicati
 | Data Storage (JSON Database) | Test queries on the JSON database to ensure correct retrieval of specific documents or entities. | | | |
 | API | Test end-to-end API interaction with the JSON database to ensure that the UI displays correct data in response to user queries. | | | |
 
+
 # Tests-de-Performance
 Les tests de performance mesurent la rapidité et l'efficacité de certaines fonctions clés sous charge.
 
@@ -75,7 +79,6 @@ Les tests de performance mesurent la rapidité et l'efficacité de certaines fon
 | Natural Language Processing (NLP) | | | Test the accuracy of the NLP models with annotated benchmark datasets (compare predicted entities or sentiment with ground truth). | |
 | Data Storage (JSON Database) | | | Test the database's ability to handle large volumes of data and concurrent requests. | |
 | API & UI | | | Test API latency and UI load times under different load conditions. | |
-
 
 
 # Test Environment & Tools
