@@ -6,8 +6,8 @@ Cette page présente les résultats détaillés des tests effectués sur le proj
 - [Tests Unitaires](#Tests-unitaires)
 - [Tests d'Intégration](#Tests-d'intégration)
 - [Tests de Performance](#Tests-de-Performance)
-- [Test Environment & Tools](#Test-Environment-&-Tools)
-- [Success Criteria](#Success-Criteria)
+- [Environnement de test & outils](#Environnement-de-test-&-outils)
+- [Critère de succès](#Critère-de-succès)
 
 # Introduction
 Cette section présente les résultats des tests automatiques exécutés via notre pipeline CI/CD sur GitHub Actions. Les tests ont été réalisés sur la branche main avant le déploiement en production.
@@ -81,7 +81,7 @@ Les tests de performance mesurent la rapidité et l'efficacité de certaines fon
 | API & UI | | | Test API latency and UI load times under different load conditions. | |
 
 
-# Test Environment & Tools
+# Environnement de test & outils
 - Unit Testing Framework: pytest, unittest, or Jest (for JavaScript-based projects).
 - Integration Testing: Use tools like Postman, Selenium, mock APIs to simulate real-life conditions.
 - CI/CD Integration: Implement automated testing using CI/CD tools like Jenkins, GitLab CI, or CircleCI to run tests on code commits.
@@ -89,7 +89,7 @@ Les tests de performance mesurent la rapidité et l'efficacité de certaines fon
 - Version Control: Ensure tests are version-controlled alongside your code (using Git or other tools).
 
 
-# Success Criteria
+# Critère de succès
 - 100% coverage of unit tests for each individual component (scraper, corpus, NLP, database, API, and UI).
 - 80%+ coverage for integration tests to ensure that major interactions between components work as expected.
 - Zero critical bugs in regression tests after new code deployments.
