@@ -7,6 +7,7 @@ Cette page présente les résultats détaillés des tests effectués sur le proj
 - [Tests d'Intégration](#Tests-d'intégration)
 - [Tests de Performance](#Tests-de-Performance)
 - [Test Environment & Tools](#Test-Environment-&-Tools)
+- [Success Criteria](#Success-Criteria)
 
 # Introduction
 Cette section présente les résultats des tests automatiques exécutés via notre pipeline CI/CD sur GitHub Actions. Les tests ont été réalisés sur la branche main avant le déploiement en production.
@@ -83,3 +84,10 @@ Les tests de performance mesurent la rapidité et l'efficacité de certaines fon
 - CI/CD Integration: Implement automated testing using CI/CD tools like Jenkins, GitLab CI, or CircleCI to run tests on code commits.
 - Load/Stress Testing: Tools like JMeter for performance testing (API and scraper performance).
 - Version Control: Ensure tests are version-controlled alongside your code (using Git or other tools).
+
+
+# Success Criteria
+- 100% coverage of unit tests for each individual component (scraper, corpus, NLP, database, API, and UI).
+- 80%+ coverage for integration tests to ensure that major interactions between components work as expected.
+- Zero critical bugs in regression tests after new code deployments.
+- Adequate performance metrics for web scraping speed, NLP processing times, and database query response times.
