@@ -1,22 +1,23 @@
-Cette page présente les résultats détaillés des tests effectués sur le projet APRIL. Vous trouverez ci-dessous une description des tests unitaires, d'intégration, et de performance, avec des liens vers les logs et métriques.
+This page presents the detailed results of the tests performed on the APRIL project. Below, you will find a description of the unit, integration, and performance tests, with links to logs and metrics.
+
 
 # Table des Matières
 - [Introduction](#Introduction)
 - [Scope](#Test-Policy-Scope)
-- [Tests Unitaires](#Tests-unitaires)
-- [Tests d'Intégration](#Tests-d'intégration)
-- [Tests de Performance](#Tests-de-Performance)
-- [Environnement de test & outils](#Environnement-de-test-&-outils)
-- [Critère de succès](#Critère-de-succès)
+- [Unit Tests](#Unit-Tests)
+- [Integration Tests](#Integration-Tests)
+- [Performance Tests](#Performance-Tests)
+- [Test Environment & Tools](#Test-Environment-&-Tools)
+- [Success Criteria](#Success-Criteria)
 
 # Introduction
-Cette section présente les résultats des tests automatiques exécutés via notre pipeline CI/CD sur GitHub Actions. Les tests ont été réalisés sur la branche main avant le déploiement en production.
+This section presents the results of the automated tests run via our CI/CD pipeline on GitHub Actions. The tests were executed on the main branch before the production deployment.
 
-Dernière exécution des tests :
-- Date : 
-- Statut global : 
+Last test execution:
+- Date:
+- Overall Status:
 
-(✅ Réussi | ❌ Échoué)
+(✅ Passed | ❌ Failed)
 
 
 # Test Policy Scope
@@ -36,8 +37,9 @@ The scope of your test policy covers the following key components:
 For each component, we will focus on the types of tests, the tools required, and the expected outcomes.
 
 
-# Tests-unitaires
-Les tests unitaires vérifient que chaque fonction de base fonctionne correctement. Voici un résumé des résultats :
+# Unit Tests
+
+Unit tests verify that each core function works correctly. Here is a summary of the results:
 
 |key component | Test             | Résultat    | Durée | Détails              |
 |--------------|------------------|-------------|-------|--------------------------|
@@ -55,8 +57,8 @@ Les tests unitaires vérifient que chaque fonction de base fonctionne correcteme
 | UI | Ensure proper data display, error handling, and interactive elements. | | | |
 
 
-# Tests-d'intégration
-Ces tests vérifient l'intégration entre les différents modules de l'application.
+# Integration Tests
+These tests verify the integration between the different modules of the application.
 
 |key component | Test             | Résultat    | Durée | Détails                  |
 |--------------|------------------|-------------|-------|--------------------------|
@@ -69,8 +71,8 @@ Ces tests vérifient l'intégration entre les différents modules de l'applicati
 | API | Test end-to-end API interaction with the JSON database to ensure that the UI displays correct data in response to user queries. | | | |
 
 
-# Tests-de-Performance
-Les tests de performance mesurent la rapidité et l'efficacité de certaines fonctions clés sous charge.
+# Performance Tests
+Performance tests measure the speed and efficiency of certain key functions under load.
 
 |key component | Métrique             | Résultat | Objectif | Détails              |
 |--------------|------------------|----------|-------|--------------------------|
@@ -81,7 +83,7 @@ Les tests de performance mesurent la rapidité et l'efficacité de certaines fon
 | API & UI | | | Test API latency and UI load times under different load conditions. | |
 
 
-# Environnement de test & outils
+# Test Environment & Tools
 - Unit Testing Framework: pytest, unittest, or Jest (for JavaScript-based projects).
 - Integration Testing: Use tools like Postman, Selenium, mock APIs to simulate real-life conditions.
 - CI/CD Integration: Implement automated testing using CI/CD tools like Jenkins, GitLab CI, or CircleCI to run tests on code commits.
@@ -89,7 +91,7 @@ Les tests de performance mesurent la rapidité et l'efficacité de certaines fon
 - Version Control: Ensure tests are version-controlled alongside your code (using Git or other tools).
 
 
-# Critère de succès
+# Success Criteria
 - 100% coverage of unit tests for each individual component (scraper, corpus, NLP, database, API, and UI).
 - 80%+ coverage for integration tests to ensure that major interactions between components work as expected.
 - Zero critical bugs in regression tests after new code deployments.
