@@ -1,4 +1,4 @@
-Cette page présente les features détaillés le projet APRIL. Vous trouverez ci-dessous une description de chaque fonctionnalités du produit et les features correspondants.
+This page presents the detailed features of the APRIL project. Below, you will find a description of each functionality of the product and the corresponding features.
 
 # Table des Matières
 - [Introduction](#Introduction)
