@@ -1,7 +1,7 @@
 This page presents the detailed results of the tests performed on the APRIL project. Below, you will find a description of the unit, integration, and performance tests, with links to logs and metrics.
 
 
-# Table des Matières
+# Table of contents
 - [Introduction](#Introduction)
 - [Scope](#Test-Policy-Scope)
 - [Unit Tests](#Unit-Tests)
