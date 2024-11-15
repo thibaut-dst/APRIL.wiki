@@ -12,12 +12,23 @@ This report outlines the CSR impact of our A.P.RI.L. project. The project enable
 
 
 # Executive Summary
+## Project Overview
+## CSR Alignment
 
 # Introduction to the IT Project
+## Overview of the Web Scraping Pipeline and UI
+## Key Objectives
 
 # CSR Strategy and Goals
+## Ethical Data Use
+## Environmental Impact
+## Social and Economic Impact
 
 # ESG Considerations
+## Environmental
+## Social
+## Governance
+
 
 # Key Metrics and Performance Indicators
 
