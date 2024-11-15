@@ -31,9 +31,16 @@ This report outlines the CSR impact of our A.P.RI.L. project. The project enable
 
 
 # Key Metrics and Performance Indicators
+## Data Ethics
+##Environmental Impact
+##Social Impact
 
 # Challenges and Solutions
+## Data and Privacy Challenges
+## Environmental Concerns
 
 # Future CSR Initiatives
+## Sustainable Growth
+## Ongoing Ethical Data Practices
 
 # Conclusion
