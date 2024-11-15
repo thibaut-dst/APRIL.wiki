@@ -1,6 +1,6 @@
 This page presents the detailed features of the APRIL project. Below, you will find a description of each functionality of the product and the corresponding features.
 
-# Table des Matières
+# Table of contents
 - [Introduction](#Introduction)
 - [Feature List](#Feature-List-(High-Level-Overview))
 - [Detailed Feature Descriptions](#Detailed-Feature-Descriptions)
