@@ -23,6 +23,9 @@ This report outlines the CSR impact of our web scraping pipeline project. The pr
 # Introduction to the IT Project
 ## Overview of the Web Scraping Pipeline and UI
 ## Key Objectives
+  - Efficient data collection and processing.
+  - User-friendly interaction with the data through a UI.
+  
 
 # CSR Strategy and Goals
 ## Ethical Data Use
