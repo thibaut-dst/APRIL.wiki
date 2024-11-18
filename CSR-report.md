@@ -26,14 +26,30 @@ This report outlines the CSR impact of our web scraping pipeline project. The pr
 
 # CSR Strategy and Goals
 ## Ethical Data Use
+- **Compliance with Data Privacy Regulations:**
+- **Transparent Data Collection:**
+- **Consent and Permissions:**
+
 ## Environmental Impact
+- **Efficient Resource Usage:**
+- **Green IT Practices:**
+
 ## Social and Economic Impact
+- **Access to Data for Social Good:**
+- **Job Creation and Skills Development:**
+- **Accessibility:**
 
 # ESG Considerations
 ## Environmental
-## Social
-## Governance
+- **Energy Efficiency:**
+- **Cloud Provider's Environmental Impact:**
 
+## Social
+- **Ethical Web Scraping:**
+- **Stakeholder Impact:**
+
+## Governance
+- **Data Governance Policies:**
 
 # Key Metrics and Performance Indicators
 ## Data Ethics
