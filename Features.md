@@ -12,6 +12,8 @@ This page presents the detailed features of the APRIL project. Below, you will f
 
 # Introduction
 - Overview of the Pipeline: 
+![overview of the pipeline](https://github.com/user-attachments/assets/a3b70c9a-8406-42a5-8aa2-8dede453ac4c)
+
 - Use Case Scenarios: 
 
 # Feature List (High-Level Overview)
