@@ -13,7 +13,12 @@ This report outlines the CSR impact of our A.P.RI.L. project. The project enable
 
 # Executive Summary
 ## Project Overview
+Analysis of Coastal Risk Perception in Occitanie (A.P.Ri.L : Analyse de la Perception des Risques Littoraux en Occitanie)
+
+To analyze the perceptions of stakeholders on coastal risks in Occitanie, the APRIL project aims to collect and analyze a representative corpus of heterogeneous textual sources from the web.
+
 ## CSR Alignment
+This report outlines the CSR impact of our web scraping pipeline project. The project enables users to efficiently gather and analyze web data through a user-friendly interface. We have ensured the project adheres to ethical standards of data collection, minimizes environmental impact, and provides social value through transparency and accessibility.
 
 # Introduction to the IT Project
 ## Overview of the Web Scraping Pipeline and UI
