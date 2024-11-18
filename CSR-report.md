@@ -86,9 +86,9 @@ The primary objective is to develop a reliable system for scraping large amounts
 
 - **Accessibility:** The project aims to ensure that the data and insights derived from the NLP analysis are accessible to a broad range of users. The user interface is designed with accessibility in mind, ensuring it is intuitive and usable for people of diverse technical backgrounds, including those with disabilities.
 
-     Accessibility Features:
-      - The UI includes features like screen reader support, keyboard navigation, and customizable settings (e.g., text size, contrast).
-      - Documentation and tutorials to assist non-technical users in utilizing the platform.
+    Accessibility Features:
+     - The UI includes features like screen reader support, keyboard navigation, and customizable settings (e.g., text size, contrast).
+     - Documentation and tutorials to assist non-technical users in utilizing the platform.
 
 # ESG Considerations
 ## Environmental
