@@ -104,8 +104,8 @@ The primary objective is to develop a reliable system for scraping large amounts
 
 # Key Metrics and Performance Indicators
 ## Data Ethics
-##Environmental Impact
-##Social Impact
+## Environmental Impact
+## Social Impact
 
 # Challenges and Solutions
 ## Data and Privacy Challenges
