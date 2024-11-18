@@ -38,20 +38,23 @@ The primary objective is to develop a reliable system for scraping large amounts
 # CSR Strategy and Goals
 ## Ethical Data Use
 - **Compliance with Data Privacy Regulations:** The project ensures compliance with global and regional data privacy regulations, such as the General Data Protection Regulation (GDPR) in Europe or the California Consumer Privacy Act (CCPA) in the U.S. Web scraping operations respect the terms and conditions of the websites being scraped, ensuring that only publicly available data is collected. No personal or sensitive data is scraped, stored, or processed, thereby protecting individual privacy and complying with relevant legal frameworks.
+
     Evidence of Compliance:
      - Scraping only public, non-personal information.
      - Regular auditing of data collection processes to ensure compliance with laws and website policies.
      - Implementing safeguards like data anonymization and strict data access controls.
 
 - **Transparent Data Collection:** Transparency is a fundamental aspect of the project. All data collection activities are clearly documented, ensuring that stakeholders are aware of the sources and methods used to collect the data. The project team acknowledges the ownership of data by its original sources and refrains from using any proprietary data without permission.
+
     Best Practices:
      - Maintaining detailed logs of websites and data scraped.
      - Clear documentation of the data collection process for transparency and accountability.
 
 - **Consent and Permissions:** While web scraping often involves gathering publicly available information, it is important to respect each website's robots.txt file or scraping policies. If a website explicitly prohibits scraping, the project does not collect data from it. For data sources where terms are ambiguous, the project seeks permission to scrape.
+    
     Examples:
-      - Scraping only from sites that permit data extraction in their terms of service.
-      - Seeking explicit consent when necessary.
+     - Scraping only from sites that permit data extraction in their terms of service.
+     - Seeking explicit consent when necessary.
 
 ## Environmental Impact
 - **Efficient Resource Usage:**
