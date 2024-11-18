@@ -37,7 +37,7 @@ The primary objective is to develop a reliable system for scraping large amounts
 
 # CSR Strategy and Goals
 ## Ethical Data Use
-- **Compliance with Data Privacy Regulations:** The project ensures compliance with global and regional data privacy regulations, such as the General Data Protection Regulation (GDPR) in Europe or the California Consumer Privacy Act (CCPA) in the U.S. Web scraping operations respect the terms and conditions of the websites being scraped, ensuring that only publicly available data is collected. No personal or sensitive data is scraped, stored, or processed, thereby protecting individual privacy and complying with relevant legal frameworks.
+- **Compliance with Data Privacy Regulations:** The project ensures compliance with global and regional data privacy regulations, such as the General Data Protection Regulation (GDPR), Web scraping operations have to respect the terms and conditions of the websites being scraped, ensuring that only publicly available data is collected. No personal or sensitive data is scraped, stored, or processed, thereby protecting individual privacy and complying with relevant legal frameworks.
 
     Evidence of Compliance:
      - Scraping only public, non-personal information.
@@ -57,13 +57,38 @@ The primary objective is to develop a reliable system for scraping large amounts
      - Seeking explicit consent when necessary.
 
 ## Environmental Impact
-- **Efficient Resource Usage:**
-- **Green IT Practices:**
+- **Efficient Resource Usage:** The project is designed to minimize its environmental footprint by optimizing resource usage. The web scraping pipeline is designed to be computationally efficient, reducing the energy consumption associated with data collection and processing.
+
+    Steps to Optimize Efficiency:
+     - Using low-power servers or cloud computing resources with low carbon footprints.
+     - Efficient data processing techniques to reduce unnecessary computation.
+     - Minimizing bandwidth consumption during data scraping to reduce network congestion.
+
+- **Green IT Practices:** Green IT practices are embedded into the project’s operations. Wherever possible, energy-efficient hardware and cloud services that are powered by renewable energy sources are utilized. The local storage infrastructure is also optimized for energy savings.
+
+   Examples of Green Practices:
+    - Using data centers that utilize renewable energy sources.
+    - Reducing storage redundancy and avoiding overprovisioning in servers.
+    - Regularly auditing the environmental impact of hardware used for scraping and processing.
 
 ## Social and Economic Impact
-- **Access to Data for Social Good:**
-- **Job Creation and Skills Development:**
-- **Accessibility:**
+- **Access to Data for Social Good:** The data collected and analyzed through this project can potentially be used for social good. By providing insights into specific topics, it could aid in research aimed at solving pressing societal issues. This data can help in public health research, consumer behavior analysis, and policy-making, depending on the topic of focus.
+
+   Impact Example:
+    - Use of the corpus for research into topics such as misinformation, healthcare trends, or social justice issues.
+    - Potential sharing of anonymized insights or aggregate-level data with non-profits or public institutions for better decision-making.
+
+- **Job Creation and Skills Development:** The project offers opportunities for job creation, particularly in the fields of data science, machine learning, and software development. By building the web scraping pipeline and the associated NLP models, it provides team members with the opportunity to upskill in areas such as data collection, processing, and analysis. It also supports the creation of new jobs in IT, analytics, and environmental science.
+
+    Contributions:
+     - Internships or apprenticeships for students and early-career professionals.
+     - Workshops or courses on web scraping and NLP offered to communities and academic institutions.
+
+- **Accessibility:** The project aims to ensure that the data and insights derived from the NLP analysis are accessible to a broad range of users. The user interface is designed with accessibility in mind, ensuring it is intuitive and usable for people of diverse technical backgrounds, including those with disabilities.
+
+     Accessibility Features:
+      - The UI includes features like screen reader support, keyboard navigation, and customizable settings (e.g., text size, contrast).
+      - Documentation and tutorials to assist non-technical users in utilizing the platform.
 
 # ESG Considerations
 ## Environmental
