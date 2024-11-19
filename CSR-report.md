@@ -108,24 +108,24 @@ The primary objective is to develop a reliable system for scraping large amounts
 ## Social
 - **Ethical Web Scraping:**
 
-a. Compliance with Legal Standards:
+   - Compliance with Legal Standards:
 
 Data Privacy Considerations: Ensure that your scraping pipeline respects privacy laws such as the General Data Protection Regulation (GDPR) in Europe. When scraping personal data, ensuring that no personally identifiable information (PII) is processed or stored without proper consent is crucial.
 
-b. Minimizing Negative Impact on Websites:
+   - Minimizing Negative Impact on Websites:
 
 Limiting server load: Ethical scraping also involves limiting the frequency and volume of requests to avoid overloading servers. Respect rate limits to prevent disrupting the normal functioning of the websites you're scraping.
 
 Data Integrity: Scraping responsibly also means not using the data for any form of malicious intent or misinformation. The data should be used in ways that align with your institution's research goals, contributing to legitimate, constructive research.
 
-c. Transparency and Collaboration:
+   - Transparency and Collaboration:
 
 Credit to Data Sources: Whenever possible, credit the websites or data sources from which you collected information. This fosters a culture of respect and transparency.
 
 
 - **Stakeholder Impact:**
 
-a. Benefiting End Users and the Public:
+   - Benefiting End Users and the Public:
 
 Advancing Scientific Knowledge for Ecological Evolution:
 Although the raw data collected is private and restricted to your research project, the insights derived from your analysis will be shared as part of a larger public study, contributing to ecological and environmental research on a global scale. This ensures that while the integrity and confidentiality of the data are maintained, the research outcomes benefit society by enhancing understanding of ecological trends and supporting environmental sustainability.
@@ -136,7 +136,7 @@ Your research conclusions can be used in the development of national and interna
 Supporting Public Awareness and Educational Initiatives:
 Once your conclusions become part of the broader public study, they can be used in educational materials or media reports to raise awareness about critical ecological issues. This could lead to more informed public discourse and potentially inspire grassroots environmental activism or support for green policies.
 
-b. Impact on Website Owners:
+   - Impact on Website Owners:
 
 Collaboration with Data Providers:
 Although the raw data remains private, the larger public study to which your research contributes will likely collaborate with ecological data sources and organizations. By responsibly handling private data and contributing only the conclusions, you ensure that your research remains aligned with ethical standards while supporting the greater mission of environmental sustainability.
