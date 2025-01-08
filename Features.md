@@ -77,6 +77,36 @@ This page presents the detailed features of the APRIL project. Below, you will f
 
   The system retrieves documents from government websites and research papers.
 
+**- Feature 2: Data Filtering and Cleaning**
+
+- Description:
+
+Removes irrelevant, duplicate, or noisy data to ensure high-quality datasets.
+
+- Supported Features:
+
+Detection of irrelevant data (e.g., advertisements).
+
+Deduplication of content.
+
+Formatting of raw text for NLP compatibility.
+
+- Configuration:
+
+Allows users to define custom filtering rules based on keywords, phrases, or formats.
+
+- Benefits:
+
+Ensures clean and standardized data for downstream processing.
+
+Improves the accuracy of analyses by removing noise.
+
+- Example Usage:
+
+Input: Raw scraped documents.
+
+Output: Filtered and cleaned text files ready for enrichment.
+
 # Architecture Diagram
 
 # Installation and Setup
