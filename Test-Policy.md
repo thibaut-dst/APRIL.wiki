@@ -28,7 +28,7 @@ The scope of your test policy covers the following key components:
 - Corpus Transformation: Converting the scraped documents into a well-structured corpus.
     - Objective: Ensure that the transformation from raw HTML/text to structured corpus data is correct and reliable.
 - Natural Language Processing (NLP): Performing tasks like Named Entity Recognition (NER), sentiment analysis, topic modeling, or other NLP tasks on the corpus.
-    - Objective: Verify that the NLP algorithms (e.g., NER, sentiment analysis) process the corpus correctly and output valid results.
+    - Objective: Verify that the NLP algorithms (e.g., NER) process the corpus correctly and output valid results.
 - Data Storage: Storing the processed data (corpus and NLP results) in a JSON database.
     - Objective: Ensure the processed data is stored and retrieved from the JSON database correctly and efficiently.
 - API & UI: Interacting with the stored data through an API and a user interface (UI).
@@ -43,11 +43,11 @@ Unit tests verify that each core function works correctly. Here is a summary of 
 
 |key component | Test             | Résultat    | Durée | Détails              |
 |--------------|------------------|-------------|-------|--------------------------|
-| Web Scraping | Test the ability to scrape data from a sample set of known URLs with different HTML structures (static and dynamic content).  | | | |
+| Web Scraping | Test the ability to scrape data from a sample set of known URLs with different HTML and PDF structures (static and dynamic content).  | | | |
 | Web Scraping | Ensure it handles edge cases like missing tags, images, or dynamic elements (e.g., JavaScript-loaded content).  | | | |
 | Corpus Transformation | Verify if the corpus adheres to a well-defined structure (e.g., sections, paragraphs, headers). | | | |
 | Corpus Transformation | Test the transformation functions, ensuring proper text extraction, formatting, and handling of non-text elements (images, code blocks, etc.). | | | |
-| Natural Language Processing (NLP) | Test individual NLP tasks like tokenization, part-of-speech tagging, entity recognition, etc. ||||
+| Natural Language Processing (NLP) | Test individual NLP tasks like tokenization, entity recognition, etc. ||||
 | Natural Language Processing (NLP) | Test with sample data to ensure NLP models produce expected results. | | | |
 | Data Storage (JSON Database) | Test functions related to storing, updating, and retrieving data from the JSON database. | | | |
 | Data Storage (JSON Database) | Ensure data integrity and proper formatting of JSON objects. | | | |
@@ -84,11 +84,10 @@ Performance tests measure the speed and efficiency of certain key functions unde
 
 
 # Test Environment & Tools
-- Unit Testing Framework: pytest, unittest, or Jest (for JavaScript-based projects).
+- Unit Testing Framework: unittest
 - Integration Testing: Use tools like Postman, Selenium, mock APIs to simulate real-life conditions.
 - CI/CD Integration: Implement automated testing using CI/CD tools like Jenkins, GitLab CI, or CircleCI to run tests on code commits.
 - Load/Stress Testing: Tools like JMeter for performance testing (API and scraper performance).
-- Version Control: Ensure tests are version-controlled alongside your code (using Git or other tools).
 
 
 # Success Criteria
