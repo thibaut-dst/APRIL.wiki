@@ -50,13 +50,19 @@ Visualizes results with charts and tables.
 
 - Feature 1: Web Scraping
 -Description: Automates the extraction of data from the web using keywords provided by users.
+
 Supported Data Formats: HTML, PDF, TXT.
+
 -Configuration: Keywords and geographic locations are configurable via the UI.
+
 -Benefits:
 Reduces manual data collection efforts.
+
 Ensures real-time data acquisition.
+
 -Example Usage:
 Input keyword: "coastal erosion."
+
 The system retrieves documents from government websites and research papers.
 
 # Architecture Diagram
