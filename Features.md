@@ -48,10 +48,17 @@ Visualizes results with charts and tables.
 
 # Detailed Feature Descriptions
 
-- Feature 1: Web Scraping
-- Description: Automates the extraction of data from the web using keywords provided by users.
+**- Feature 1: Web Scraping**
+- Description: 
 
-Supported Data Formats: HTML, PDF, TXT.
+Automates the extraction of data from the web using keywords provided by users.
+
+- Supported Data Formats: 
+  HTML
+
+  PDF
+
+  TXT
 
 - Configuration: Keywords and geographic locations are configurable via the UI.
 
