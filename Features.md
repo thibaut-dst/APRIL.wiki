@@ -138,6 +138,66 @@ Input: Cleaned documents.
 
 Output: Documents enriched with metadata such as identified organizations, locations, and keywords.
 
+**- Feature 4: User Interface for Search and Sorting**
+
+- Description:
+
+Provides a responsive interface for users to search, sort, and explore documents.
+
+- Supported Features:
+
+Keyword-based search.
+
+Sorting by relevance, location, or title.
+
+Interactive visualizations.
+
+- Configuration:
+
+Customizable sorting options and filters based on user needs.
+
+- Benefits:
+
+Simplifies the exploration of large datasets.
+
+Provides a user-friendly environment for data discovery.
+
+- Example Usage:
+
+Input: Search query for "coastal vulnerability."
+
+Output: A list of sorted and filtered documents displayed on the UI.
+
+**- Feature 5: Storage and Archival**
+
+- Description:
+
+Stores cleaned and enriched documents in a database for future retrieval.
+
+- Supported Features:
+
+MongoDB integration for document storage.
+
+Indexed search for quick access.
+
+Backup and archival of processed datasets.
+
+- Configuration:
+
+Configurable retention policies and database management settings.
+
+- Benefits:
+
+Ensures long-term accessibility of processed data.
+
+Enables scalable storage solutions.
+
+- Example Usage:
+
+Input: Enriched documents.
+
+Output: Indexed and searchable datasets stored in the database.
+
 # Architecture Diagram
 
 # Installation and Setup
