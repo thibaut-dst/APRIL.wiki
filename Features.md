@@ -107,6 +107,81 @@ Input: Raw scraped documents.
 
 Output: Filtered and cleaned text files ready for enrichment.
 
+
+以下是所有内容标题前的点替换为 - 的版本：
+
+- Feature 1: Web Scraping
+
+Description:
+Automates the extraction of data from the web using keywords provided by users.
+
+Supported Data Formats:
+
+HTML
+PDF
+TXT
+Configuration:
+Keywords and geographic locations are configurable via the UI.
+
+Benefits:
+
+Reduces manual data collection efforts.
+Ensures real-time data acquisition.
+Example Usage:
+
+Input keyword: "coastal erosion."
+The system retrieves documents from government websites and research papers.
+- Feature 2: Data Filtering and Cleaning
+
+Description:
+Removes irrelevant, duplicate, or noisy data to ensure high-quality datasets.
+
+Supported Features:
+
+Detection of irrelevant data (e.g., advertisements).
+Deduplication of content.
+Formatting of raw text for NLP compatibility.
+Configuration:
+Allows users to define custom filtering rules based on keywords, phrases, or formats.
+
+Benefits:
+
+Ensures clean and standardized data for downstream processing.
+Improves the accuracy of analyses by removing noise.
+Example Usage:
+
+Input: Raw scraped documents.
+Output: Filtered and cleaned text files ready for enrichment.
+**- Feature 3: Enrichment with NLP**
+
+- Description:
+
+Enhances documents with metadata, named entity recognition (NER), and semantic analysis.
+
+- Supported Features:
+
+Keyword extraction.
+
+Named entity recognition.
+
+Sentiment analysis.
+
+- Configuration:
+
+Allows users to define which NLP processes should be applied to the dataset.
+
+- Benefits:
+
+Adds meaningful context to raw data.
+
+Prepares datasets for advanced analytics or visualization.
+
+- Example Usage:
+
+Input: Cleaned documents.
+
+Output: Documents enriched with metadata such as identified organizations, locations, and keywords.
+
 # Architecture Diagram
 
 # Installation and Setup
