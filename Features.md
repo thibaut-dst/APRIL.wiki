@@ -28,21 +28,36 @@ Filters advertisements, duplicate content, and irrelevant files.
 
 Extracts meaningful paragraphs for further analysis.
 
+-Natural Language Processing (NLP):
+
+Scores document relevance based on keyword frequency.
+
+Highlights key phrases and extracts metadata (e.g., author, publication date).
+
+-Data Storage:
+
+Stores data in MongoDB for scalability and easy retrieval.
+
+Categorizes documents by location, keywords, and relevance.
+
+-Interactive User Interface:
+
+Enables users to search, sort, and filter documents.
+
+Visualizes results with charts and tables.
+
 # Detailed Feature Descriptions
 
-- Feature 1: 
-   -Description: 
-
-(Supported Data Formats: 
-Configuration: 
-Benefits:
-Example Usage:
-Customizability:
-Example:
-Supported Platforms:
-Types of Reports:
-Integration with External Tools:
-Error Recovery:)
+- Feature 1: Web Scraping
+-Description: Automates the extraction of data from the web using keywords provided by users.
+Supported Data Formats: HTML, PDF, TXT.
+-Configuration: Keywords and geographic locations are configurable via the UI.
+-Benefits:
+Reduces manual data collection efforts.
+Ensures real-time data acquisition.
+-Example Usage:
+Input keyword: "coastal erosion."
+The system retrieves documents from government websites and research papers.
 
 # Architecture Diagram
 
