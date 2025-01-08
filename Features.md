@@ -20,10 +20,12 @@ This page presents the detailed features of the APRIL project. Below, you will f
 - Web Scraping:
 
 Supports multiple data types: HTML, PDF, TXT.
+
 Retrieves data using keyword-based searches.
 - Data Cleaning:
 
 Filters advertisements, duplicate content, and irrelevant files.
+
 Extracts meaningful paragraphs for further analysis.
 
 # Detailed Feature Descriptions
