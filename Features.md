@@ -19,32 +19,32 @@ This page presents the detailed features of the APRIL project. Below, you will f
 # Feature List (High-Level Overview)
 - Web Scraping:
 
-Supports multiple data types: HTML, PDF, TXT.
+  Supports multiple data types: HTML, PDF, TXT.
 
-Retrieves data using keyword-based searches.
+  Retrieves data using keyword-based searches.
 - Data Cleaning:
 
-Filters advertisements, duplicate content, and irrelevant files.
+  Filters advertisements, duplicate content, and irrelevant files.
 
-Extracts meaningful paragraphs for further analysis.
+  Extracts meaningful paragraphs for further analysis.
 
 - Natural Language Processing (NLP):
 
-Scores document relevance based on keyword frequency.
+  Scores document relevance based on keyword frequency.
 
-Highlights key phrases and extracts metadata (e.g., author, publication date).
+  Highlights key phrases and extracts metadata (e.g., author, publication date).
 
 - Data Storage:
 
-Stores data in MongoDB for scalability and easy retrieval.
+  Stores data in MongoDB for scalability and easy retrieval.
 
-Categorizes documents by location, keywords, and relevance.
+  Categorizes documents by location, keywords, and relevance.
 
 - Interactive User Interface:
 
-Enables users to search, sort, and filter documents.
+  Enables users to search, sort, and filter documents.
 
-Visualizes results with charts and tables.
+  Visualizes results with charts and tables.
 
 # Detailed Feature Descriptions
 
