@@ -28,19 +28,19 @@ Filters advertisements, duplicate content, and irrelevant files.
 
 Extracts meaningful paragraphs for further analysis.
 
--Natural Language Processing (NLP):
+- Natural Language Processing (NLP):
 
 Scores document relevance based on keyword frequency.
 
 Highlights key phrases and extracts metadata (e.g., author, publication date).
 
--Data Storage:
+- Data Storage:
 
 Stores data in MongoDB for scalability and easy retrieval.
 
 Categorizes documents by location, keywords, and relevance.
 
--Interactive User Interface:
+- Interactive User Interface:
 
 Enables users to search, sort, and filter documents.
 
