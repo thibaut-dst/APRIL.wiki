@@ -197,35 +197,3 @@ Enables scalable storage solutions.
 Input: Enriched documents.
 
 Output: Indexed and searchable datasets stored in the database.
-
-# Architecture Diagram
-
-# Installation and Setup
-## Prerequisites
-- Python 3.12+
-- pip (Python package installer)
-
-## Steps
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/thibaut-dst/APRIL.git
-   ```
-2. **Navigate to the project directory:**
-   ```bash
-   cd project-name
-   ```
-4. **Install dependencies:**
-   ```bash
-   pip install -r requirements.txt
-   ```
-## Usage
-To start the application, use the following command:
-   ```bash
-   python main.py
-   ```
-
-# Usage Guide
-- Basic Workflow:
-- Advanced Usage:
-
-# Troubleshooting and FAQ
