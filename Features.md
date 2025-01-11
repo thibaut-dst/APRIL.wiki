@@ -2,8 +2,7 @@ This page presents the detailed features of the APRIL project. Below, you will f
 
 # Table of contents
 - [Introduction](#Introduction)
-- [Feature List](#Feature-List-(High-Level-Overview))
-- [Detailed Feature Descriptions](#Detailed-Feature-Descriptions)
+- [Feature List](#Feature-List)
 - [Architecture Diagram](#Architecture-Diagram)
 - [Installation and Setup](#Installation-and-Setup)
 - [Usage Guide](#Usage-Guide)
@@ -14,186 +13,128 @@ This page presents the detailed features of the APRIL project. Below, you will f
 - Overview of the Pipeline: 
 ![overview of the pipeline](https://github.com/user-attachments/assets/a3b70c9a-8406-42a5-8aa2-8dede453ac4c)
 
-- Use Case Scenarios: 
 
-# Feature List (High-Level Overview)
-- Web Scraping:
+# Feature List
 
-  Supports multiple data types: HTML, PDF, TXT.
+# APRIL Project - Feature Overview
 
-  Retrieves data using keyword-based searches.
-- Data Cleaning:
+## 1. Web Scraping
 
-  Filters advertisements, duplicate content, and irrelevant files.
+**Description:**
 
-  Extracts meaningful paragraphs for further analysis.
+- Automated extraction of data from diverse web sources using user-defined keywords.
+- Supports multiple data formats: **HTML**, **PDF**, and **TXT**.
 
-- Natural Language Processing (NLP):
+**Key Features:**
 
-  Scores document relevance based on keyword frequency.
+- Real-time data acquisition from government websites, news articles, research papers, and more.
+- Possibility to Configure keyword and geographic search parameters by replacing/editing the data/Vocabulaire\_Expert\_CSV.csv file following its 3 column format.
 
-  Highlights key phrases and extracts metadata (e.g., author, publication date).
+**Benefits:**
 
-- Data Storage:
+- Minimizes manual data collection efforts.
+- Ensures continuous and updated data retrieval.
 
-  Stores data in MongoDB for scalability and easy retrieval.
+**Example Usage:**
 
-  Categorizes documents by location, keywords, and relevance.
+- Input: Keyword "coastal erosion".
+- Output: Relevant documents from environmental reports and news sites.
 
-- Interactive User Interface:
+---
 
-  Enables users to search, sort, and filter documents.
+## 2. Data Filtering and Cleaning
 
-  Visualizes results with charts and tables.
+**Description:**
 
-# Detailed Feature Descriptions
+- Ensures high-quality datasets by removing irrelevant, duplicate, and noisy data.
 
-**- Feature 1: Web Scraping**
-- Description: 
+**Key Features:**
 
-  Automates the extraction of data from the web using keywords provided by users.
+- Automatic detection and removal of advertisements and unrelated content.
+- Deduplication of documents.
+- Extraction of relevant paragraphs and formatting for NLP processing.
 
-- Supported Data Formats: 
+**Benefits:**
 
-  HTML
+- Improves analysis accuracy by eliminating noise.
+- Provides clean, structured data for enrichment.
 
-  PDF
+**Example Usage:**
 
-  TXT
+- Input: Raw scraped documents.
+- Output: Cleaned text files, free from ads and duplicates.
 
-- Configuration: 
+---
 
-  Keywords and geographic locations are configurable via the UI.
+## 3. Data Enrichment with NLP
 
-- Benefits:
+**Description:**
 
-  Reduces manual data collection efforts.
+- Enhances documents through advanced Natural Language Processing (NLP) techniques.
 
-  Ensures real-time data acquisition.
+**Key Features:**
 
-- Example Usage:
+- **Keyword Extraction**: Identifies important terms.
+- **Named Entity Recognition (NER)**: Detects entities like organizations, locations, and people.
+- **Sentiment Analysis**: Assesses emotional tone.
+- **Pertinence Scoring**: Measures document relevance based on the keyword occurences 
 
-  Input keyword: "coastal erosion."
+**Benefits:**
 
-  The system retrieves documents from government websites and research papers.
+- Provides meaningful context to raw data.
+- Prepares data for deeper analysis and visualization.
 
-**- Feature 2: Data Filtering and Cleaning**
+**Example Usage:**
 
-- Description:
+- Input: Cleaned documents.
+- Output: Enriched files with metadata (e.g., keywords, entities, sentiment scores).
 
-Removes irrelevant, duplicate, or noisy data to ensure high-quality datasets.
+---
 
-- Supported Features:
+## 4. Interactive User Interface (UI)
 
-Detection of irrelevant data (e.g., advertisements).
+**Description:**
 
-Deduplication of content.
+- User-friendly interface for searching, sorting, and exploring datasets.
 
-Formatting of raw text for NLP compatibility.
+**Key Features:**
 
-- Configuration:
+- Keyword-based search and dynamic filtering.
+- Sorting by relevance, date, location, or title.
+- Interactive visualizations (charts and tables).
+- Semantic Scoring: Measures document relevance based on the keyword used  to search the corpus
 
-Allows users to define custom filtering rules based on keywords, phrases, or formats.
+**Benefits:**
 
-- Benefits:
+- Simplifies navigation through large datasets.
+- Offers an intuitive platform for data exploration.
 
-Ensures clean and standardized data for downstream processing.
+**Example Usage:**
 
-Improves the accuracy of analyses by removing noise.
+- Input: Search for "coastal vulnerability."
+- Output: Sorted and filtered results with interactive displays.
 
-- Example Usage:
+---
 
-Input: Raw scraped documents.
+## 5. Data Storage and Management
 
-Output: Filtered and cleaned text files ready for enrichment.
+**Description:**
 
+- Scalable storage of processed data using MongoDB for efficient retrieval.
 
-**- Feature 3: Enrichment with NLP**
+**Key Features:**
 
-- Description:
+- Indexed storage for quick searches.
+- Categorization by location, keyword, and relevance.
+- Backup and archival capabilities.
 
-Enhances documents with metadata, named entity recognition (NER), and semantic analysis.
+**Benefits:**
 
-- Supported Features:
+- Ensures long-term data accessibility.
+- Provides scalable and organized data management.
 
-Keyword extraction.
+**Example Usage:**
 
-Named entity recognition.
+- Input: Enriched documents.
+- Output: Structured, searchable datasets stored in the database.
 
-Sentiment analysis.
-
-- Configuration:
-
-Allows users to define which NLP processes should be applied to the dataset.
-
-- Benefits:
-
-Adds meaningful context to raw data.
-
-Prepares datasets for advanced analytics or visualization.
-
-- Example Usage:
-
-Input: Cleaned documents.
-
-Output: Documents enriched with metadata such as identified organizations, locations, and keywords.
-
-**- Feature 4: User Interface for Search and Sorting**
-
-- Description:
-
-Provides a responsive interface for users to search, sort, and explore documents.
-
-- Supported Features:
-
-Keyword-based search.
-
-Sorting by relevance, location, or title.
-
-Interactive visualizations.
-
-- Configuration:
-
-Customizable sorting options and filters based on user needs.
-
-- Benefits:
-
-Simplifies the exploration of large datasets.
-
-Provides a user-friendly environment for data discovery.
-
-- Example Usage:
-
-Input: Search query for "coastal vulnerability."
-
-Output: A list of sorted and filtered documents displayed on the UI.
-
-**- Feature 5: Storage and Archival**
-
-- Description:
-
-Stores cleaned and enriched documents in a database for future retrieval.
-
-- Supported Features:
-
-MongoDB integration for document storage.
-
-Indexed search for quick access.
-
-Backup and archival of processed datasets.
-
-- Configuration:
-
-Configurable retention policies and database management settings.
-
-- Benefits:
-
-Ensures long-term accessibility of processed data.
-
-Enables scalable storage solutions.
-
-- Example Usage:
-
-Input: Enriched documents.
-
-Output: Indexed and searchable datasets stored in the database.
