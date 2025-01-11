@@ -3,10 +3,6 @@ This page presents the detailed features of the APRIL project. Below, you will f
 # Table of contents
 - [Introduction](#Introduction)
 - [Feature List](#Feature-List)
-- [Architecture Diagram](#Architecture-Diagram)
-- [Installation and Setup](#Installation-and-Setup)
-- [Usage Guide](#Usage-Guide)
-- [Troubleshooting and FAQ](#Troubleshooting-and-FAQ)
 
 
 # Introduction
