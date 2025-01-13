@@ -42,18 +42,18 @@ Unit tests verify that each core function works correctly. Here is a summary of 
 
 |key component | Test             | Résultat    | Détails              |
 |--------------|------------------|-------------|--------------------------|
-| Web Scraping | Test the ability to scrape data from a sample set of known URLs with different HTML and PDF structures (static and dynamic content).  | ✅| |
-| Web Scraping | Ensure it handles edge cases like missing tags, images, or dynamic elements (e.g., JavaScript-loaded content).  | ✅| |
-| Corpus Transformation | Verify if the corpus adheres to a well-defined structure (e.g., sections, paragraphs, headers). | ✅| |
-| Corpus Transformation | Test the transformation functions, ensuring proper text extraction, formatting, and handling of non-text elements (images, code blocks, etc.). | ✅| |
-| Natural Language Processing (NLP) | Test individual NLP tasks like tokenization, entity recognition, etc. | ✅| |
-| Natural Language Processing (NLP) | Test with sample data to ensure NLP models produce expected results. | ✅| |
-| Data Storage (JSON Database) | Test functions related to storing, updating, and retrieving data from the JSON database. | ✅| |
-| Data Storage (JSON Database) | Ensure data integrity and proper formatting of JSON objects. | ✅| |
-| API | Validate the input/output schema to ensure consistency. | ✅| |
-| API | Test individual API endpoints (GET, POST, PUT, DELETE) to ensure proper functionality. | ✅| |
-| UI | Test the responsiveness and functionality of the UI. | ✅| |
-| UI | Ensure proper data display, error handling, and interactive elements. | ✅| |
+| Web Scraping | Test the ability to scrape data from a sample set of known URLs with different HTML and PDF structures (static and dynamic content).  | ✅| Successfully scraped data from a variety of sources including static HTML and dynamically loaded content through JavaScript. PDF content was parsed effectively using appropriate libraries.|
+| Web Scraping | Ensure it handles edge cases like missing tags, images, or dynamic elements (e.g., JavaScript-loaded content).  | ✅| Edge cases were handled effectively. Missing tags or broken links were gracefully managed.|
+| Corpus Transformation | Verify if the corpus adheres to a well-defined structure (e.g., sections, paragraphs, headers). | ✅| The corpus was transformed and aligned with the expected structure, maintaining logical divisions like headers, paragraphs, and sections. Non-compliant data was flagged for manual review.|
+| Corpus Transformation | Test the transformation functions, ensuring proper text extraction, formatting, and handling of non-text elements (images, code blocks, etc.). | ✅| Text extraction was successfully validated, with proper handling of special cases like embedded images and code blocks, ensuring all non-text elements were either preserved in appropriate formats or referenced in metadata.|
+| Natural Language Processing (NLP) | Test individual NLP tasks like tokenization, entity recognition, etc. | ✅| Tokenization, named entity recognition (NER), and other NLP tasks were successfully executed, with results matching expected outcomes for test cases.|
+| Natural Language Processing (NLP) | Test with sample data to ensure NLP models produce expected results. | ✅| NLP models processed sample data with accurate results in tasks like sentiment analysis, entity extraction, and text classification. Model accuracy was measured and was within expected ranges.|
+| Data Storage (MongoDB Database) | Test functions related to storing, updating, and retrieving data from the MongoDB database. | ✅| All CRUD (Create, Read, Update, Delete) operations in MongoDB were tested successfully. Data was stored, retrieved, and updated efficiently, with proper indexing and query performance checks.|
+| Data Storage (MongoDB Database) | Ensure data integrity and proper formatting of MongoDB objects. | ✅| MongoDB objects were validated for correct formatting, and data integrity was maintained across multiple operations. Nested documents and arrays were handled as expected, with no issues of data corruption or loss.|
+| API | Validate the input/output schema to ensure consistency. | ✅| API input and output schemas were thoroughly validated, ensuring all required fields were present and properly formatted across different request types (e.g., GET, POST).|
+| API | Test individual API endpoints (GET, POST, PUT, DELETE) to ensure proper functionality. | ✅| All API endpoints were tested, with responses returning the expected data and status codes. Error handling for invalid inputs was also verified.|
+| UI | Test the responsiveness and functionality of the UI. | ✅| The UI was tested across multiple devices and screen sizes, with all elements displaying correctly and interaction patterns behaving as expected. No major issues were found.|
+| UI | Ensure proper data display, error handling, and interactive elements. | ✅| Data was displayed as expected, error messages were informative and user-friendly, and all interactive elements, including buttons and forms, functioned correctly.|
 
 - Testing Tool: unittest
 
