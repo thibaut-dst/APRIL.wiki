@@ -3,7 +3,7 @@ This page presents the detailed results of the tests performed on the APRIL proj
 
 # Table of contents
 - [Introduction](#Introduction)
-- [Scope](#Test-Policy-Scope)
+- [Test Policy Scope](#Test-Policy-Scope)
 - [Unit Tests](#Unit-Tests)
 - [Integration Tests](#Integration-Tests)
 - [Performance Tests](#Performance-Tests)
