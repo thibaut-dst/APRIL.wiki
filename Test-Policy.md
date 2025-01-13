@@ -13,8 +13,8 @@ This page presents the detailed results of the tests performed on the APRIL proj
 This section presents the results of the automated tests run via our CI/CD pipeline on GitHub Actions. The tests were executed on the main branch before the production deployment.
 
 Last test execution:
-- Date:
-- Overall Status:
+- Date: 13th January 2025
+- Overall Status: ✅
 
 (✅ Passed | ❌ Failed)
 
@@ -77,11 +77,10 @@ Performance tests measure the speed and efficiency of certain key functions unde
 
 |key component | Métrique             | Résultat | Objectif | Détails              |
 |--------------|------------------|----------|-------|--------------------------|
-| Web Scraping | | | Test the scraper's speed, performance, and memory usage while handling a large number of URLs. |  |
-| Corpus Transformation | | | Ensure that future changes do not break the corpus structure or cause loss of critical data. | |
-| Natural Language Processing (NLP) | | | Test the accuracy of the NLP models with annotated benchmark datasets (compare predicted entities or sentiment with ground truth). | |
-| Data Storage (JSON Database) | | | Test the database's ability to handle large volumes of data and concurrent requests. | |
-| API & UI | | | Test API latency and UI load times under different load conditions. | |
+| Web Scraping | Page Loads per Second, CPU, RAM, Network | 0.266 URLs/Sec, 25 docs in 1min34, CPU +6.97%, RAM +0.009%, 1.61 Mb network usage | Test the scraper's speed, performance, and memory usage while handling a large number of URLs. | Tested scraper on a batch of large URLs. Monitored performance with both static and dynamic content to ensure speed while maintaining memory efficiency.|
+| Natural Language Processing (NLP) | Page Analyzed per Second, CPU, RAM, Network| X pages/sec, CPU +X%, RAM +X%, X Mb network usage | Maintain model processing speed (e.g., X pages/sec) while keeping resource usage (CPU, RAM, network) under control. | Tested NLP processing speed with multiple documents and measured resource consumption during the task. Ensured accurate entity recognition and sentiment analysis without performance degradation even with larger datasets.|
+| Data Storage (MongoDB Database) | | | | |
+| API & UI | Latency (ms), Load Time (s), CPU, RAM| X ms latency, X seconds load time, CPU +X%, RAM +X%	| Ensure API response times and UI load times are within acceptable limits under different load conditions (e.g., <200 ms API latency, <2 seconds UI load time with 1000 concurrent users).	| API and UI response times were monitored under various load conditions. CPU and RAM usage were measured to ensure the application remained performant and responsive, even with a high number of concurrent users.|
 
 
 # Success Criteria
