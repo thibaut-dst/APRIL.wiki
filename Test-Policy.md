@@ -42,18 +42,18 @@ Unit tests verify that each core function works correctly. Here is a summary of 
 
 |key component | Test             | Résultat    | Détails              |
 |--------------|------------------|-------------|--------------------------|
-| Web Scraping | Test the ability to scrape data from a sample set of known URLs with different HTML and PDF structures (static and dynamic content).  | ✅ | |
-| Web Scraping | Ensure it handles edge cases like missing tags, images, or dynamic elements (e.g., JavaScript-loaded content).  | ✅ | |
-| Corpus Transformation | Verify if the corpus adheres to a well-defined structure (e.g., sections, paragraphs, headers). | ✅ | |
-| Corpus Transformation | Test the transformation functions, ensuring proper text extraction, formatting, and handling of non-text elements (images, code blocks, etc.). | ✅ | |
-| Natural Language Processing (NLP) | Test individual NLP tasks like tokenization, entity recognition, etc. | ✅ | |
-| Natural Language Processing (NLP) | Test with sample data to ensure NLP models produce expected results. | ✅ | |
-| Data Storage (JSON Database) | Test functions related to storing, updating, and retrieving data from the JSON database. | ✅ | |
-| Data Storage (JSON Database) | Ensure data integrity and proper formatting of JSON objects. | ✅ | |
-| API | Validate the input/output schema to ensure consistency. | ✅ | |
-| API | Test individual API endpoints (GET, POST, PUT, DELETE) to ensure proper functionality. | ✅ | |
-| UI | Test the responsiveness and functionality of the UI. | ✅ | |
-| UI | Ensure proper data display, error handling, and interactive elements. | ✅ | |
+| Web Scraping | Test the ability to scrape data from a sample set of known URLs with different HTML and PDF structures (static and dynamic content).  | ✅| |
+| Web Scraping | Ensure it handles edge cases like missing tags, images, or dynamic elements (e.g., JavaScript-loaded content).  | ✅| |
+| Corpus Transformation | Verify if the corpus adheres to a well-defined structure (e.g., sections, paragraphs, headers). | ✅| |
+| Corpus Transformation | Test the transformation functions, ensuring proper text extraction, formatting, and handling of non-text elements (images, code blocks, etc.). | ✅| |
+| Natural Language Processing (NLP) | Test individual NLP tasks like tokenization, entity recognition, etc. | ✅| |
+| Natural Language Processing (NLP) | Test with sample data to ensure NLP models produce expected results. | ✅| |
+| Data Storage (JSON Database) | Test functions related to storing, updating, and retrieving data from the JSON database. | ✅| |
+| Data Storage (JSON Database) | Ensure data integrity and proper formatting of JSON objects. | ✅| |
+| API | Validate the input/output schema to ensure consistency. | ✅| |
+| API | Test individual API endpoints (GET, POST, PUT, DELETE) to ensure proper functionality. | ✅| |
+| UI | Test the responsiveness and functionality of the UI. | ✅| |
+| UI | Ensure proper data display, error handling, and interactive elements. | ✅| |
 
 - Testing Tool: unittest
 
