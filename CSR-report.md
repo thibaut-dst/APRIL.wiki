@@ -5,9 +5,6 @@ This report outlines the CSR impact of our A.P.RI.L. project. The project enable
 - [Introduction to the IT Project](#Introduction-to-the-IT-Project)
 - [CSR Strategy and Goals](#CSR-Strategy-and-Goals)
 - [ESG Considerations](#ESG-Considerations)
-- [Key Metrics and Performance Indicators](#Key-Metrics-and-Performance-Indicators)
-- [Challenges and Solutions](#Challenges-and-Solutions)
-- [Future CSR Initiatives](#Future-CSR-Initiatives)
 - [Conclusion](#Conclusion)
 
 
@@ -54,7 +51,7 @@ The primary objective is to develop a reliable system for scraping large amounts
 - **Efficient Resource Usage:** The project is designed to minimize its environmental footprint by optimizing resource usage. The web scraping pipeline is designed to be computationally efficient, reducing the energy consumption associated with data collection and processing.
 
     Steps to Optimize Efficiency:
-     - Using low-power servers or cloud computing resources with low carbon footprints.
+     - Using low-power servers or cloud computing resources with low carbon footprints to host the service.
      - Efficient data processing techniques to reduce unnecessary computation.
      - Minimizing bandwidth consumption during data scraping to reduce network congestion.
 
@@ -62,7 +59,7 @@ The primary objective is to develop a reliable system for scraping large amounts
 
    Examples of Green Practices:
     - Using data centers that utilize renewable energy sources.
-    - Reducing storage redundancy and avoiding overprovisioning in servers.
+    - Reducing storage redundancy and avoiding over-provisioning in servers.
     - Regularly auditing the environmental impact of hardware used for scraping and processing.
 
 ## Social and Economic Impact
@@ -86,8 +83,10 @@ The primary objective is to develop a reliable system for scraping large amounts
 
 # ESG Considerations
 ## Environmental
-- **Energy Efficiency:**
-- **Cloud Provider's Environmental Impact:**
+- **Energy Efficiency:** The project ensures its operations are as energy-efficient as possible. By leveraging low-power servers and optimizing the web scraping pipeline to reduce unnecessary computations, the overall energy consumption is minimized. The use of cloud services with a strong commitment to sustainability ensures that the energy demands of the project are met with minimal environmental impact.
+
+- **Server Provider's Environmental Impact:** The server services utilized for hosting the infrastructure are selected based on their environmental practices. Preference is given to providers that run their data centers on renewable energy, further reducing the carbon footprint of the project. Continuous monitoring of the environmental impact of cloud services ensures that energy consumption is kept to a minimum.
+
 
 ## Social
 - **Ethical Web Scraping:**
@@ -123,19 +122,13 @@ The primary objective is to develop a reliable system for scraping large amounts
 
 
 ## Governance
-- **Data Governance Policies:**
+- **Data Governance Policies:** The project enforces strict data governance policies to maintain the security, privacy, and integrity of the data collected. The policies ensure that data handling and processing are transparent, compliant with legal regulations, and safeguarded against misuse. Additionally, regular audits and reviews of data governance practices help maintain high standards.
 
-# Key Metrics and Performance Indicators
-## Data Ethics
-## Environmental Impact
-## Social Impact
-
-# Challenges and Solutions
-## Data and Privacy Challenges
-## Environmental Concerns
-
-# Future CSR Initiatives
-## Sustainable Growth
-## Ongoing Ethical Data Practices
 
 # Conclusion
+
+The A.P.RI.L. project successfully aligns with CSR principles by prioritizing ethical data use, environmental sustainability, and social good. Through responsible data collection, energy-efficient practices, and a commitment to transparency, the project minimizes its environmental impact while delivering valuable insights for public benefit. Its commitment to stakeholder well-being, through accessibility and job creation, further highlights its social and economic value.
+
+For a detailed breakdown of the CSR metrics and their measurement, please refer to our [CSR Report on GitHub](https://github.com/thibaut-dst/APRIL/blob/main/pipeline.log).
+
+By integrating these CSR values into the design and execution of the project, we ensure that A.P.RI.L. contributes positively to society and the environment while maintaining the highest standards of governance and compliance.
