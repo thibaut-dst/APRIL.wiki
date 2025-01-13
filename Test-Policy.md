@@ -7,7 +7,6 @@ This page presents the detailed results of the tests performed on the APRIL proj
 - [Unit Tests](#Unit-Tests)
 - [Integration Tests](#Integration-Tests)
 - [Performance Tests](#Performance-Tests)
-- [Test Environment & Tools](#Test-Environment-&-Tools)
 - [Success Criteria](#Success-Criteria)
 
 # Introduction
@@ -41,20 +40,22 @@ For each component, we will focus on the types of tests, the tools required, and
 
 Unit tests verify that each core function works correctly. Here is a summary of the results:
 
-|key component | Test             | Résultat    | Durée | Détails              |
-|--------------|------------------|-------------|-------|--------------------------|
-| Web Scraping | Test the ability to scrape data from a sample set of known URLs with different HTML and PDF structures (static and dynamic content).  | | | |
-| Web Scraping | Ensure it handles edge cases like missing tags, images, or dynamic elements (e.g., JavaScript-loaded content).  | | | |
-| Corpus Transformation | Verify if the corpus adheres to a well-defined structure (e.g., sections, paragraphs, headers). | | | |
-| Corpus Transformation | Test the transformation functions, ensuring proper text extraction, formatting, and handling of non-text elements (images, code blocks, etc.). | | | |
-| Natural Language Processing (NLP) | Test individual NLP tasks like tokenization, entity recognition, etc. ||||
-| Natural Language Processing (NLP) | Test with sample data to ensure NLP models produce expected results. | | | |
-| Data Storage (JSON Database) | Test functions related to storing, updating, and retrieving data from the JSON database. | | | |
-| Data Storage (JSON Database) | Ensure data integrity and proper formatting of JSON objects. | | | |
-| API | Validate the input/output schema to ensure consistency. | | | |
-| API | Test individual API endpoints (GET, POST, PUT, DELETE) to ensure proper functionality. | | | |
-| UI | Test the responsiveness and functionality of the UI. | | | |
-| UI | Ensure proper data display, error handling, and interactive elements. | | | |
+|key component | Test             | Résultat    | Détails              |
+|--------------|------------------|-------------|--------------------------|
+| Web Scraping | Test the ability to scrape data from a sample set of known URLs with different HTML and PDF structures (static and dynamic content).  | ✅ | |
+| Web Scraping | Ensure it handles edge cases like missing tags, images, or dynamic elements (e.g., JavaScript-loaded content).  | ✅ | |
+| Corpus Transformation | Verify if the corpus adheres to a well-defined structure (e.g., sections, paragraphs, headers). | ✅ | |
+| Corpus Transformation | Test the transformation functions, ensuring proper text extraction, formatting, and handling of non-text elements (images, code blocks, etc.). | ✅ | |
+| Natural Language Processing (NLP) | Test individual NLP tasks like tokenization, entity recognition, etc. | ✅ | |
+| Natural Language Processing (NLP) | Test with sample data to ensure NLP models produce expected results. | ✅ | |
+| Data Storage (JSON Database) | Test functions related to storing, updating, and retrieving data from the JSON database. | ✅ | |
+| Data Storage (JSON Database) | Ensure data integrity and proper formatting of JSON objects. | ✅ | |
+| API | Validate the input/output schema to ensure consistency. | ✅ | |
+| API | Test individual API endpoints (GET, POST, PUT, DELETE) to ensure proper functionality. | ✅ | |
+| UI | Test the responsiveness and functionality of the UI. | ✅ | |
+| UI | Ensure proper data display, error handling, and interactive elements. | ✅ | |
+
+- Testing Tool: unittest
 
 
 # Integration Tests
@@ -81,13 +82,6 @@ Performance tests measure the speed and efficiency of certain key functions unde
 | Natural Language Processing (NLP) | | | Test the accuracy of the NLP models with annotated benchmark datasets (compare predicted entities or sentiment with ground truth). | |
 | Data Storage (JSON Database) | | | Test the database's ability to handle large volumes of data and concurrent requests. | |
 | API & UI | | | Test API latency and UI load times under different load conditions. | |
-
-
-# Test Environment & Tools
-- Unit Testing Framework: unittest
-- Integration Testing: Use tools like Postman, Selenium, mock APIs to simulate real-life conditions.
-- CI/CD Integration: Implement automated testing using CI/CD tools like Jenkins, GitLab CI, or CircleCI to run tests on code commits.
-- Load/Stress Testing: Tools like JMeter for performance testing (API and scraper performance).
 
 
 # Success Criteria
