@@ -31,7 +31,7 @@ Ultimately, by combining web scraping, data analysis, and stakeholder engagement
 # Authors
 
 - [thibaut-dst](https://github.com/thibaut-dst):
-Contributed to the design, architecture, NLP features, frontend and UI/UX design.
+Spearheaded the design, system architecture, NLP feature development, frontend and UI/UX design.
 
 -  [l-gou](https://github.com/l-gou):
 Led the project, NLP features, managed documentation, and handled testing efforts.
