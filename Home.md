@@ -28,7 +28,7 @@ Ultimately, by combining web scraping, data analysis, and stakeholder engagement
 - Number of documents by keywords? (minimum of 1, less critical than the previous one).
 
 
-# Contributors
+# Authors
 
 - [@username1](https://github.com/thibaut-dst):
 Contributed to the design, architecture, frontend development, and UI/UX design of the project.
