@@ -26,3 +26,21 @@ Ultimately, by combining web scraping, data analysis, and stakeholder engagement
 - Recall rate (number of documents found compared to the number of existing documents) → Issue of unknown information on existing content.
 - Number of documents by location? (minimum of 50 for at least 70% of the locations).
 - Number of documents by keywords? (minimum of 1, less critical than the previous one).
+
+
+# Contributors
+
+## [@username1](https://github.com/thibaut-dst)
+Contributed to the design, architecture, frontend development, and UI/UX design of the project.
+
+## [@username2](https://github.com/l-gou)
+Led the project, managed documentation, and handled testing efforts.
+
+## [@username3](https://github.com/theoP17)
+Worked on frontend development and conducted research on available options and best practices.
+
+## [@username4](https://github.com/antoinebtb)
+Focused on backend development and API integration.
+
+## [@username5](https://github.com/pharaoph09)
+Contributed to backend development and wrote documentation.
