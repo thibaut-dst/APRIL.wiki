@@ -61,15 +61,15 @@ Unit tests verify that each core function works correctly. Here is a summary of 
 # Integration Tests
 These tests verify the integration between the different modules of the application.
 
-|key component | Test             | Résultat    | Durée | Détails                  |
-|--------------|------------------|-------------|-------|--------------------------|
-| Web Scraping | Test the scraper with a live website to verify that it extracts articles and metadata as expected. | | | |
-| Corpus Transformation | Test the integration of the web scraping and corpus transformation steps to ensure that scraped data is transformed correctly. | | | |
-| Natural Language Processing (NLP) | Verify that the corpus is processed correctly by the NLP pipeline from input (corpus) to output (structured results in JSON format). | | | |
-| Natural Language Processing (NLP) | Test compatibility between different NLP models if switching between them. | | | |
-| Data Storage (JSON Database) | Verify that the pipeline (NLP output) correctly inserts data into the database. | | | |
-| Data Storage (JSON Database) | Test queries on the JSON database to ensure correct retrieval of specific documents or entities. | | | |
-| API | Test end-to-end API interaction with the JSON database to ensure that the UI displays correct data in response to user queries. | | | |
+|key component | Test             | Résultat     | Détails                  |
+|--------------|------------------|--------------|--------------------------|
+| Web Scraping | Test the scraper with a live website to verify that it extracts articles and metadata as expected. | ✅ | The scraper was tested on multiple live websites, extracting articles and relevant metadata (e.g., titles, authors, dates) correctly, even from dynamic content and different site structures.|
+| Corpus Transformation | Test the integration of the web scraping and corpus transformation steps to ensure that scraped data is transformed correctly. | ✅ | The integration of web scraping and corpus transformation was successful. Scraped data was cleaned, structured, and formatted correctly, with headings, sections, and paragraphs identified accurately.|
+| Natural Language Processing (NLP) | Verify that the corpus is processed correctly by the NLP pipeline from input (corpus) to output (structured results in JSON format). | ✅ | The NLP pipeline correctly processed the transformed corpus and produced structured results in JSON format, including tokenization, entity recognition, and topic categorization. No errors or misclassifications were found in test cases.|
+| Natural Language Processing (NLP) | Test compatibility between different NLP models if switching between them. | ✅ | Various NLP models were swapped and tested for compatibility. The pipeline handled different models without requiring major changes, and output formats remained consistent.|
+| Data Storage (MongoDB Database) | Verify that the pipeline (NLP output) correctly inserts data into the database. | ✅ | NLP output was correctly inserted into the MongoDB database. Data fields were correctly mapped to MongoDB collections, ensuring structured storage.|
+| Data Storage (MongoDB Database) | Test queries on the JSON database to ensure correct retrieval of specific documents or entities. | ✅ | Queries were tested on MongoDB, retrieving specific documents and entities based on search criteria. Data was fetched accurately with no issues in querying performance or correctness.|
+| API | Test end-to-end API interaction with the JSON database to ensure that the UI displays correct data in response to user queries. | ✅ | The API was tested in an end-to-end flow. It successfully interacted with MongoDB, returning correct data to the UI. User queries via the UI returned expected results, with proper error handling for edge cases.|
 
 
 # Performance Tests
