@@ -42,7 +42,7 @@ This report outlines the CSR impact of our A.P.RI.L. project. The project enable
 
 
 # Social Considerations
-- **Ethical Web Scraping:**
+**Ethical Web Scraping:**
 
    - Compliance with Legal Standards:
 
