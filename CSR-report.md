@@ -129,6 +129,6 @@ The primary objective is to develop a reliable system for scraping large amounts
 
 The A.P.RI.L. project successfully aligns with CSR principles by prioritizing ethical data use, environmental sustainability, and social good. Through responsible data collection, energy-efficient practices, and a commitment to transparency, the project minimizes its environmental impact while delivering valuable insights for public benefit. Its commitment to stakeholder well-being, through accessibility and job creation, further highlights its social and economic value.
 
-For a detailed breakdown of the CSR metrics and their measurement, please refer to our [CSR Report on GitHub](https://github.com/thibaut-dst/APRIL/wiki).
+For a detailed breakdown of the CSR metrics and their measurement, please refer to our [CSR Report on GitHub](https://github.com/thibaut-dst/APRIL/tree/main/environmental-considerations).
 
 By integrating these CSR values into the design and execution of the project, we ensure that A.P.RI.L. contributes positively to society and the environment while maintaining the highest standards of governance and compliance.
