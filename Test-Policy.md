@@ -81,7 +81,7 @@ Performance tests measure the speed and efficiency of certain key functions unde
 | Natural Language Processing (NLP) | Page Analyzed per Second, CPU, RAM| 0.219 pages/sec, 25 docs in 1min54, CPU +33.19% | Maintain model processing speed (e.g., X pages/sec) while keeping resource usage (CPU, RAM, network) under control. | Tested NLP processing speed with multiple documents and measured resource consumption during the task. Ensured accurate entity recognition and sentiment analysis without performance degradation even with larger datasets.|
 | API & UI | Latency (ms/Mo), Load Time (s), CPU, RAM| 316 ms/Mo latency, 6 seconds load time, CPU +65.7% | Ensure API response times and UI load times are within acceptable limits under different load conditions.| API and UI response times were monitored under various load conditions. CPU and RAM usage were measured to ensure the application remained performant and responsive, even with a high number of concurrent users.|
 
-The performance tests were conducted in a virtual machine environment configured with 2 CPUs and 8 GB of RAM.
+The performance tests were conducted in a virtual machine environment configured with 2 CPU cores ( Intel Xeon Silver 4210 @ 2.20 GHz, allocated 2 cores) and 8 GB of RAM.
 
 # Success Criteria
 - 100% coverage of unit tests for each individual component (scraper, corpus, NLP, database, API, and UI).
