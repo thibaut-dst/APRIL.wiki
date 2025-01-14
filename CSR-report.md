@@ -26,12 +26,7 @@ This report outlines the CSR impact of our A.P.RI.L. project. The project enable
 
 
 ## Environmental Impact
-**Green IT Practices:** Green IT practices are embedded into the project’s operations. Wherever possible, energy-efficient hardware and storage services that are powered by renewable energy sources are utilized. The local storage infrastructure is also optimized for energy savings.
-
-   Examples of Green Practices:
-    - Using data centers that utilize renewable energy sources.
-    - Reducing storage redundancy and avoiding over-provisioning in servers.
-    - Regularly auditing the environmental impact of hardware used for scraping and processing.
+This topic has been covered in a detailed report that you can find at [CSR Report on GitHub](https://github.com/thibaut-dst/APRIL/tree/main/environmental-considerations).
 
 ## Social and Economic Impact
 **Access to Data for Social Good:** The data collected and analyzed through this project can potentially be used for social good. By providing insights into specific topics, it could aid in research aimed at solving pressing societal issues. This data can help in public health research, consumer behavior analysis, and policy-making, depending on the topic of focus.
@@ -40,10 +35,7 @@ This report outlines the CSR impact of our A.P.RI.L. project. The project enable
     - Use of the corpus for research into topics such as misinformation, healthcare trends, or social justice issues.
     - Potential sharing of anonymized insights or aggregate-level data with non-profits or public institutions for better decision-making.
 
-
-# Social Considerations
 **Ethical Web Scraping:**
-
    - Compliance with Legal Standards:
 
      Data Privacy Considerations: Ensure that your scraping pipeline respects privacy laws such as the General Data Protection Regulation (GDPR) in Europe. When scraping personal data, ensuring that no personally identifiable information (PII) is processed or stored without proper consent is crucial.
