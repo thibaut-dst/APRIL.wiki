@@ -36,4 +36,6 @@ This report outlines the CSR impact of our A.P.RI.L. project. The project enable
 This topic has been covered in a detailed report that you can find at [CSR Report on GitHub](https://github.com/thibaut-dst/APRIL/tree/main/environmental-considerations).
 
 ## Social and Economic Impact
-**Access to Data for Social Good:** The data collected and analyzed through this project can potentially be used for social good. By providing insights into specific topics, it could aid in research aimed at solving pressing societal issues. This data can help in public research, policy-making and raise awareness on some global warming consequences.
+- **Access to Data for Social Good:** The data collected and analyzed through this project has the potential to drive positive social outcomes. By offering insights into key topics, it can support research aimed at addressing critical societal challenges. This data can be instrumental in public research, informing policy-making, and raising awareness of issues like the consequences of global warming.
+
+- **Promoting Equity in Research:** The project democratizes access to valuable data that might otherwise be difficult to obtain, particularly for researchers, nonprofits, and institutions with limited resources. By making data and insights widely available, the project supports more equitable participation in research, allowing underrepresented groups and regions to contribute to and benefit from important findings. This can lead to more diverse perspectives and inclusive solutions to global issues.
