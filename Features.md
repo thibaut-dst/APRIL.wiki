@@ -141,6 +141,13 @@ In addition to automated extraction, the scraper now logs URLs where data extrac
 - Reason for Failure: Logs the reason for failure (e.g., 404 error, invalid content structure).
 - Visualization of Failed URLs: Failed URLs are displayed in the UI for user review and potential manual follow-up.
 
+
+**Benefits:**
+
+- Improved Scraping Transparency: The feature provides users with insight into the scraping process by listing URLs that did not work, making troubleshooting easier.
+- Easy Recovery: Users can manually investigate or retry failed URLs through the UI, improving the robustness of the scraping pipeline.
+- Comprehensive Data Collection: Ensures no data source is missed by highlighting scraping failures.
+
 **Example Usage:**
 
 - Input: Keyword "coastal erosion" with 100 URLs for scraping.
