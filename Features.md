@@ -126,3 +126,22 @@ This page presents the detailed features of the APRIL project. Below, you will f
 - Input: Enriched documents.
 - Output: Structured, searchable datasets stored in the database.
 
+
+---
+
+## 6. Error Handling and Failed URL Logging
+
+**Description:**
+
+In addition to automated extraction, the scraper now logs URLs where data extraction fails. [link](https://github.com/thibaut-dst/APRIL/blob/main/data/url_errors.log)
+
+**Key Features:**
+
+- Failed Scraping Log: Automatically logs URLs when a scraping attempt does not succeed due to issues like network errors, invalid content format, or other scraping challenges.
+- Reason for Failure: Logs the reason for failure (e.g., 404 error, invalid content structure).
+- Visualization of Failed URLs: Failed URLs are displayed in the UI for user review and potential manual follow-up.
+
+**Example Usage:**
+
+- Input: Keyword "coastal erosion" with 100 URLs for scraping.
+- Output: Relevant documents from successful scraping and a list of failed URLs with reasons.
