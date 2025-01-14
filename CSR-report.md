@@ -7,13 +7,6 @@ This report outlines the CSR impact of our A.P.RI.L. project. The project enable
 - [ESG Considerations](#ESG-Considerations)
 - [Conclusion](#Conclusion)
 
-
-# CSR Alignment
-This report outlines the CSR impact of our web scraping pipeline project. The project enables users to efficiently gather and analyze web data through a user-friendly interface. We have ensured the project adheres to ethical standards of data collection, minimizes environmental impact, and provides social value through transparency and accessibility.
-
-# Introduction to the Project
-The APRIL project analyzes how the population of the Occitanie region of southern France perceive coastal risks such as sea-level rise, erosion, and extreme weather events. By collecting and analyzing diverse web-based data (news articles, reports, social media, etc.), the project aims to inform adaptive coastal management policies through insights gained from Natural Language Processing (NLP).
-
 # CSR Strategy and Goals
 ## Ethical Data Use
 - **Compliance with Data Privacy Regulations:** This project ensures adherence to data privacy laws, such as the General Data Protection Regulation (GDPR). Web scraping operations focus exclusively on publicly available information, with no personal or sensitive data being collected, processed, or stored. This approach ensures compliance with privacy standards while safeguarding individual rights. The project's legal framework also aligns with recent developments in French law, confirming the legitimacy of text and data mining for research purposes.
@@ -48,14 +41,7 @@ The APRIL project analyzes how the population of the Occitanie region of souther
     - Potential sharing of anonymized insights or aggregate-level data with non-profits or public institutions for better decision-making.
 
 
-# ESG Considerations
-## Environmental
-- **Energy Efficiency:** The project ensures its operations are as energy-efficient as possible. By leveraging low-power servers and optimizing the web scraping pipeline to reduce unnecessary computations, the overall energy consumption is minimized. The use of cloud services with a strong commitment to sustainability ensures that the energy demands of the project are met with minimal environmental impact.
-
-- **Server Provider's Environmental Impact:** The server services utilized for hosting the infrastructure are selected based on their environmental practices. Preference is given to providers that run their data centers on renewable energy, further reducing the carbon footprint of the project. Continuous monitoring of the environmental impact of cloud services ensures that energy consumption is kept to a minimum.
-
-
-## Social
+# Social Considerations
 - **Ethical Web Scraping:**
 
    - Compliance with Legal Standards:
@@ -71,25 +57,6 @@ The APRIL project analyzes how the population of the Occitanie region of souther
    - Transparency and Collaboration:
 
      Credit to Data Sources: Whenever possible, credit the websites or data sources from which you collected information. This fosters a culture of respect and transparency.
-
-
-- **Stakeholder Impact:**
-
-   - Benefiting End Users and the Public:
-
-     Advancing Scientific Knowledge for Ecological Evolution: Although the raw data collected is private and restricted to your research project, the insights derived from your analysis will be shared as part of a larger public study, contributing to ecological and environmental research on a global scale. This ensures that while the integrity and confidentiality of the data are maintained, the research outcomes benefit society by enhancing understanding of ecological trends and supporting environmental sustainability.
-
-     Informing Policy and Global Action: Your research conclusions can be used in the development of national and international environmental policies. By contributing to a larger public study, your analysis helps influence governmental and organizational decisions on matters like climate change, habitat preservation, and sustainable practices, which will have widespread positive effects on both ecosystems and human populations.
-
-     Supporting Public Awareness and Educational Initiatives: Once your conclusions become part of the broader public study, they can be used in educational materials or media reports to raise awareness about critical ecological issues. This could lead to more informed public discourse and potentially inspire grassroots environmental activism or support for green policies.
-
-    - Impact on Website Owners:
-
-      Collaboration with Data Providers: Although the raw data remains private, the larger public study to which your research contributes will likely collaborate with ecological data sources and organizations. By responsibly handling private data and contributing only the conclusions, you ensure that your research remains aligned with ethical standards while supporting the greater mission of environmental sustainability.
-
-
-## Governance
-- **Data Governance Policies:** The project enforces strict data governance policies to maintain the security, privacy, and integrity of the data collected. The policies ensure that data handling and processing are transparent, compliant with legal regulations, and safeguarded against misuse. Additionally, regular audits and reviews of data governance practices help maintain high standards.
 
 
 # Conclusion
