@@ -133,7 +133,7 @@ This page presents the detailed features of the APRIL project. Below, you will f
 
 **Description:**
 
-In addition to automated extraction, the scraper now logs URLs where data extraction fails. [link](https://github.com/thibaut-dst/APRIL/blob/main/data/url_errors.log)
+In addition to automated extraction, the scraper now logs URLs where data extraction fails. [file](https://github.com/thibaut-dst/APRIL/blob/main/data/url_errors.log)
 
 **Key Features:**
 
