@@ -25,16 +25,6 @@ This report outlines the CSR impact of our A.P.RI.L. project. The project enable
 - **Consent and Permission:** Although web scraping often involves gathering publicly available data, the project carefully respects each website’s robots.txt file and scraping policies. If scraping is explicitly prohibited, data is not collected from that site. In cases where terms are unclear, the project seeks explicit permission to scrape.
 
 
-## Environmental Impact
-This topic has been covered in a detailed report that you can find at [CSR Report on GitHub](https://github.com/thibaut-dst/APRIL/tree/main/environmental-considerations).
-
-## Social and Economic Impact
-**Access to Data for Social Good:** The data collected and analyzed through this project can potentially be used for social good. By providing insights into specific topics, it could aid in research aimed at solving pressing societal issues. This data can help in public health research, consumer behavior analysis, and policy-making, depending on the topic of focus.
-
-   Impact Example:
-    - Use of the corpus for research into topics such as misinformation, healthcare trends, or social justice issues.
-    - Potential sharing of anonymized insights or aggregate-level data with non-profits or public institutions for better decision-making.
-
 **Ethical Web Scraping:**
    - Compliance with Legal Standards:
 
@@ -51,10 +41,12 @@ This topic has been covered in a detailed report that you can find at [CSR Repor
      Credit to Data Sources: Whenever possible, credit the websites or data sources from which you collected information. This fosters a culture of respect and transparency.
 
 
-# Conclusion
+## Environmental Impact
+This topic has been covered in a detailed report that you can find at [CSR Report on GitHub](https://github.com/thibaut-dst/APRIL/tree/main/environmental-considerations).
 
-The A.P.RI.L. project successfully aligns with CSR principles by prioritizing ethical data use, environmental sustainability, and social good. Through responsible data collection, energy-efficient practices, and a commitment to transparency, the project minimizes its environmental impact while delivering valuable insights for public benefit. Its commitment to stakeholder well-being, through accessibility and job creation, further highlights its social and economic value.
+## Social and Economic Impact
+**Access to Data for Social Good:** The data collected and analyzed through this project can potentially be used for social good. By providing insights into specific topics, it could aid in research aimed at solving pressing societal issues. This data can help in public health research, consumer behavior analysis, and policy-making, depending on the topic of focus.
 
-For a detailed breakdown of the CSR metrics and their measurement, please refer to our [CSR Report on GitHub](https://github.com/thibaut-dst/APRIL/tree/main/environmental-considerations).
-
-By integrating these CSR values into the design and execution of the project, we ensure that A.P.RI.L. contributes positively to society and the environment while maintaining the highest standards of governance and compliance.
+   Impact Example:
+    - Use of the corpus for research into topics such as misinformation, healthcare trends, or social justice issues.
+    - Potential sharing of anonymized insights or aggregate-level data with non-profits or public institutions for better decision-making.
