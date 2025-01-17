@@ -8,49 +8,75 @@ This page presents the detailed features of the APRIL project. Below, you will f
 
 ## 1. Web Scraping
 
-**Description:**
-
-- Automated extraction of data from diverse web sources using user-defined keywords.
-- Supports multiple data formats: **HTML**, **PDF**, and **TXT**.
+**Description:**  
+This process involves automatically extracting relevant data from web pages and PDF files to gather information for analysis. The scraping focuses on retrieving content and metadata, which are then stored in a MongoDB database for efficient management.
 
 **Key Features:**
 
-- Real-time data acquisition from government websites, news articles, research papers, and more.
-- Possibility to Configure keyword and geographic search parameters by replacing/editing the data/Vocabulaire\_Expert\_CSV.csv file following its 3 column format.
+- **Metadata Scraping from URLs (HTML):**  
+  Extracts metadata such as title, description, author, and published date from HTML pages.  
+  *Implementation:* The `meta_scraping` function collects metadata using the BeautifulSoup library.  
+  *Code Reference:* `functions/scraping.py`.
+
+- **PDF and HTML Content Extraction:**  
+  Retrieves text content from both PDF files and HTML pages for comprehensive data coverage.  
+  *Implementation:* The `pdf_to_text` and `pdf_meta_scraping` functions handle PDF content extraction.  
+  *Code Reference:* `functions/scraping.py`.
+
+- **Keyword-Based Web Scraping:**  
+  Automates searches and data extraction based on user-defined keywords to target relevant content.  
+  *Implementation:* The `scrape_webpages_to_db` function uses Google search results and filters content based on keywords.  
+  *Code Reference:* `functions/scraping.py`.
+
+- **Error Logging:**  
+  Implements robust logging mechanisms to capture successful operations and handle errors effectively.  
+  *Implementation:* Custom loggers record errors in `data/url_errors.log` and general logs in `pipeline.log`.  
+  *Code Reference:* `functions/scraping.py`.
+
+**Libraries Used:**
+- **BeautifulSoup:** For parsing HTML content.
+- **Requests:** For handling HTTP requests.
+- **PyMuPDF (fitz):** For extracting text and metadata from PDFs.
+- **MongoDB:** For structured data storage.
 
 **Benefits:**
-
-- Minimizes manual data collection efforts.
-- Ensures continuous and updated data retrieval.
-
-**Example Usage:**
-
-- Input: Keyword "coastal erosion".
-- Output: Relevant documents from environmental reports and news sites.
+- **Automated Data Collection:** Reduces manual effort in gathering data from diverse web sources.
+- **Scalable and Efficient:** Handles large-scale data scraping and storage.
+- **Error Tracking:** Ensures traceability and debugging through detailed logging.
 
 ---
 
 ## 2. Data Filtering and Cleaning
 
-**Description:**
-
-- Ensures high-quality datasets by removing irrelevant, duplicate, and noisy data.
+**Description:**  
+This stage focuses on refining the scraped data by eliminating irrelevant, duplicate, or low-quality content, ensuring high data integrity for analysis.
 
 **Key Features:**
 
-- Automatic detection and removal of advertisements and unrelated content.
-- Deduplication of documents.
-- Extraction of relevant paragraphs and formatting for NLP processing.
+- **Duplicate Removal:**  
+  Prevents redundant data storage by checking URLs and content before insertion into the database.  
+  *Implementation:* The `scrape_webpages_to_db` function verifies if URLs already exist in the MongoDB collection before processing.  
+  *Code Reference:* `functions/scraping.py`.
+
+- **Keyword Filtering:**  
+  Filters content based on user-defined keywords to ensure relevance.  
+  *Implementation:* The `contains_keywords` function checks if key terms are present in the content.  
+  *Code Reference:* `functions/scraping.py`.
+
+- **Error Handling and Logging:**  
+  Captures failed scraping attempts and logs errors for future analysis.  
+  *Implementation:* Errors are logged through a dedicated error logger (`errorLogger`).  
+  *Code Reference:* `functions/scraping.py`.
+
+**Libraries Used:**
+- **Pandas:** For data manipulation and filtering.
+- **Logging:** For tracking operations and errors.
 
 **Benefits:**
+- **Enhanced Data Quality:** Filters and cleans data to ensure relevance and consistency.
+- **Efficient Data Management:** Prevents duplication and minimizes irrelevant data storage.
+- **Robust Error Management:** Detailed logging facilitates debugging and process optimization.
 
-- Improves analysis accuracy by eliminating noise.
-- Provides clean, structured data for enrichment.
-
-**Example Usage:**
-
-- Input: Raw scraped documents.
-- Output: Cleaned text files, free from ads and duplicates.
 
 ---
 
