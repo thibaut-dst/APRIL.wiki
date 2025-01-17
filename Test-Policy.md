@@ -35,6 +35,7 @@ The scope of your test policy covers the following key components:
 
 For each component, we will focus on the types of tests, the tools required, and the expected outcomes.
 
+---
 
 # Unit Tests
 
@@ -55,13 +56,43 @@ Unit tests verify that each core function works correctly. Here is a summary of 
 | UI | Test the responsiveness and functionality of the UI. | ✅| The UI was tested across multiple devices and screen sizes, with all elements displaying correctly and interaction patterns behaving as expected. No major issues were found.|
 | UI | Ensure proper data display, error handling, and interactive elements. | ✅| Data was displayed as expected, error messages were informative and user-friendly, and all interactive elements, including buttons and forms, functioned correctly.|
 
-- Testing Tool: unittest
-- Directory: [link](https://github.com/thibaut-dst/APRIL/tree/main/functions/tests)
-- Commande: 
-``` bash
+
+### Testing Tool
+
+In this project, unit testing is performed using the **unittest** tool, which is part of Python's standard library. This framework allows for structuring tests, making assertions to validate code behavior, and generating detailed reports on the test execution.
+
+### Test Directory
+
+Test files are organized into two main directories based on the type of functionality being tested. You can access the tests by following the links below:
+
+- **Function Tests**: [functions/tests](https://github.com/thibaut-dst/APRIL/tree/main/functions/tests)
+- **Route Tests**: [routes/tests](https://github.com/thibaut-dst/APRIL/tree/main/routes/tests)
+
+### Test Execution Commands
+
+Tests can be run individually or in groups using the following commands. These commands utilize `unittest` to execute the tests defined in a specific Python file.
+
+#### 1. Running tests in the functions directory:
+```bash
 /usr/local/bin/python3 -m unittest functions/tests/test_file_name.py
-/usr/local/bin/python3 -m unittest routes/tests/test_file_name.py 
 ```
+
+#### 2. Running tests in the routes directory:
+```bash
+/usr/local/bin/python3 -m unittest routes/tests/test_file_name.py
+```
+
+These commands allow you to run tests in isolation for a given file. You can replace `test_file_name.py` with the desired test file name.
+
+### Test Process Explanation
+
+Each test is written to validate specific functionality within the project. Unit tests help ensure that each part of the code works correctly in isolation. The test results are shown in the console output, where errors or failures are clearly reported, allowing for quick debugging.
+
+In case of success, the test will return a message confirming that the operation proceeded as expected. In case of failure, the `unittest` framework provides detailed trace information about the encountered error, which allows for quickly locating issues in the code and applying the necessary fixes.
+
+
+
+---
 
 # Integration Tests
 These tests verify the integration between the different modules of the application.
@@ -76,6 +107,7 @@ These tests verify the integration between the different modules of the applicat
 | Data Storage (MongoDB Database) | Test queries on the JSON database to ensure correct retrieval of specific documents or entities. | ✅ | Queries were tested on MongoDB, retrieving specific documents and entities based on search criteria. Data was fetched accurately with no issues in querying performance or correctness.|
 | API | Test end-to-end API interaction with the JSON database to ensure that the UI displays correct data in response to user queries. | ✅ | The API was tested in an end-to-end flow. It successfully interacted with MongoDB, returning correct data to the UI. User queries via the UI returned expected results, with proper error handling for edge cases.|
 
+---
 
 # Performance Tests
 Performance tests measure the speed and efficiency of certain key functions under load.
@@ -87,6 +119,8 @@ Performance tests measure the speed and efficiency of certain key functions unde
 | API & UI | Latency (ms/Mo), Load Time (s), CPU, RAM| 316 ms/Mo latency, 6 seconds load time, CPU +65.7% | Ensure API response times and UI load times are within acceptable limits under different load conditions.| API and UI response times were monitored under various load conditions. CPU and RAM usage were measured to ensure the application remained performant and responsive, even with a high number of concurrent users.|
 
 The performance tests were conducted in a virtual machine environment configured with 2 CPU cores ( Intel Xeon Silver 4210 @ 2.20 GHz, allocated 2 cores) and 8 GB of RAM.
+
+---
 
 # Success Criteria
 - 100% coverage of unit tests for each individual component (scraper, corpus, NLP, database, API, and UI).
