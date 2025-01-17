@@ -56,26 +56,54 @@ This page presents the detailed features of the APRIL project. Below, you will f
 
 ## 3. Data Enrichment with NLP
 
-**Description:**
-
-- Enhances documents through advanced Natural Language Processing (NLP) techniques.
+**Description:**  
+Enhances documents through advanced Natural Language Processing (NLP) techniques, improving their structure and content. This allows for richer insights and prepares data for deeper analysis.
 
 **Key Features:**
 
-- **Keyword Extraction**: Identifies important terms.
-- **Named Entity Recognition (NER)**: Detects entities like organizations, locations, and people.
-- **Sentiment Analysis**: Assesses emotional tone.
-- **Pertinence Scoring**: Measures document relevance based on the keyword occurences 
+- **Keyword Extraction:**  
+  Identifies important terms or keywords from documents, enabling a more focused analysis of the content. This is achieved by extracting relevant words from predefined vocabularies (research and analysis-specific keywords) using a custom word tracking function.  
+  *Implementation:* The function `word_tracking` counts occurrences of target words (from a CSV file) in the text.  
+  *Code Reference:* [word_tracking function](https://github.com/thibaut-dst/APRIL/blob/main/functions/text_processing.py).
+
+- **Named Entity Recognition (NER):**  
+  Detects named entities such as organizations, locations, and people from the text. This is crucial for identifying important concepts within documents.  
+  *Implementation:* Using the spaCy library, the `ner` function extracts and categorizes entities from the processed text.  
+  *Code Reference:* [ner function](https://github.com/thibaut-dst/APRIL/blob/main/functions/text_processing.py).
+
+- **Pertinence Scoring:**  
+  Measures the relevance of a document based on how closely the content aligns with user-defined search and analysis keywords. This score helps in filtering documents based on their importance to a specific research question.  
+  *Implementation:* The function `pertinence_sementic` computes the relevance score by calculating the semantic proximity between the document's content and the search/analysis terms using cosine similarity.  
+  *Code Reference:* [pertinence_sementic function](https://github.com/thibaut-dst/APRIL/blob/main/functions/score_sementic.py).
+
+**Libraries & model used:**
+
+- **spaCy (model fr_core_news_lg):**  
+  A powerful NLP library for text processing, used for named entity recognition (NER) and text cleaning (e.g., removing stop words and punctuation).  
+  *Reference:* [spaCy Documentation](https://spacy.io/).
+
+- **Sentence Transformers (SBERT):**  
+  A library for generating embeddings (vector representations) of sentences or words, which are used for semantic similarity calculation. The lightweight `all-MiniLM-L6-v2` model is employed for relevance scoring.  
+  *Reference:* [Sentence Transformers Documentation](https://www.sbert.net/).
 
 **Benefits:**
 
-- Provides meaningful context to raw data.
-- Prepares data for deeper analysis and visualization.
+- **Improved Document Context:**  
+  NLP techniques provide deeper meaning to raw data by identifying important keywords and entities, which allows for a better understanding of document content.
+  
+- **Advanced Search and Filtering:**  
+  Pertinence scoring helps prioritize documents based on how relevant they are to the user’s research goals, enabling more focused analysis.
+
+- **Scalable Enrichment:**  
+  The enrichment process can be easily scaled to handle large volumes of documents by automating keyword extraction, NER, and relevance scoring.
 
 **Example Usage:**
 
-- Input: Cleaned documents.
-- Output: Enriched files with metadata (e.g., keywords, entities, sentiment scores).
+- **Input:** Cleaned documents (free from ads, duplicates, and irrelevant content).  
+- **Output:** Enriched files with metadata, such as:
+  - **Keywords** identified from the research and analysis vocabularies.
+  - **Named Entities** (e.g., organizations, locations).
+  - **Pertinence Scores** that measure the relevance of the document to the user-defined keywords.
 
 ---
 
