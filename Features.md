@@ -90,7 +90,7 @@ This page presents the detailed features of the APRIL project. Below, you will f
 - Keyword-based search and dynamic filtering.
 - Sorting by relevance, date, location, or title.
 - Interactive visualizations (charts and tables).
-- Semantic Scoring: Measures document relevance based on the keyword used  to search the corpus
+- Semantic Scoring: Measures document relevance based on the keyword used to search the corpus
 
 **Benefits:**
 
