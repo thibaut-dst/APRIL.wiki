@@ -53,7 +53,7 @@ The system can be easily adapted for different topics by updating the vocabulary
 The CSV file must retain the same name and format with **three columns**:
 
 1. **Vocabulaire de recherche** *(Search Vocabulary)*: Keywords used for search queries.
-2. **Localisation de recherche** *(Search Location)*: Specific locations or domains to target during the search. These terms will be combined with all search keywords to generate queries for Google searches, refining the results to focus on the specified areas.
+2. **Localisation de recherche** *(Search Location)*: Specific locations to target during the search. These terms will be combined with all search keywords to generate queries for Google searches, refining the results to focus on the specified areas.
 3. **Vocabulaire d'analyse** *(Analysis Vocabulary)*: Terms used for deeper analysis and filtering of the scraped content.
 
 **Example CSV Format:**
