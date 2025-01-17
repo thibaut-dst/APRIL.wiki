@@ -56,7 +56,8 @@ Unit tests verify that each core function works correctly. Here is a summary of 
 | UI | Ensure proper data display, error handling, and interactive elements. | ✅| Data was displayed as expected, error messages were informative and user-friendly, and all interactive elements, including buttons and forms, functioned correctly.|
 
 - Testing Tool: unittest
-
+- Directory: [link](https://github.com/thibaut-dst/APRIL/tree/main/functions/tests)
+- Commande: 
 ``` bash
 /usr/local/bin/python3 -m unittest functions/tests/file_name.py
 ```
