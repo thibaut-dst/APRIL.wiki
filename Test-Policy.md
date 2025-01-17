@@ -57,6 +57,9 @@ Unit tests verify that each core function works correctly. Here is a summary of 
 
 - Testing Tool: unittest
 
+''' bash
+/usr/local/bin/python3 -m unittest functions/tests/file_name.py
+'''
 
 # Integration Tests
 These tests verify the integration between the different modules of the application.
