@@ -59,7 +59,8 @@ Unit tests verify that each core function works correctly. Here is a summary of 
 - Directory: [link](https://github.com/thibaut-dst/APRIL/tree/main/functions/tests)
 - Commande: 
 ``` bash
-/usr/local/bin/python3 -m unittest functions/tests/file_name.py
+/usr/local/bin/python3 -m unittest functions/tests/test_file_name.py
+/usr/local/bin/python3 -m unittest routes/tests/test_file_name.py 
 ```
 
 # Integration Tests
